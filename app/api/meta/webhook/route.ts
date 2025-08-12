@@ -1,5 +1,5 @@
 import { NextRequest } from 'next/server';
-import { verifyMetaSignature } from '@/lib/verifyMetaSignature';
+import { verifyMetaSignature } from 'lib/verifyMetaSignature';
 
 export const runtime = 'nodejs'; // ensure Node runtime
 export const dynamic = 'force-dynamic'; // avoid caching
